@@ -1,19 +1,24 @@
-# Hill Driver — 2D physics prototype
+# Hill Driver — browser hill-climb prototype
 
-A browser-playable, original-art hill-climb driving prototype inspired by the broad gameplay loop of classic 2D hill-climbing games. It is not affiliated with or endorsed by Fingersoft and does not include proprietary Hill Climb Racing assets.
+A responsive, browser-playable 2D hill-climb game made with vanilla HTML, CSS and JavaScript. It is an original homage to the broad arcade mechanics of classic hill-climb games, not an official Fingersoft product.
 
-## Run
-Open `index.html` in a modern browser. No build step or network access is required.
+## Play
+Open [index.html](index.html) in a modern browser. The game has no build step, dependencies or network requirement.
 
 ## Controls
-- Desktop: **D / →** gas, **A / ←** brake/reverse, **Space** pause.
-- Touch devices: on-screen **GAS** and **BRAKE** pedals.
+- Desktop: **A / ←** brake, **D / →** gas, **Space** pause.
+- Touch devices: use the on-screen **BRAKE** and **GAS** pedals.
+- In the air, the pedals rotate the jeep to help control its landing angle.
 
-## Included
-- Responsive canvas renderer and touch controls.
-- Procedural rolling terrain and a simple rigid-body vehicle model with suspension-like terrain response.
-- Airborne pitch control, fuel drain/refill, coins, distance, pause and restart.
-- Original vector-drawn jeep and driver.
+## Current features
+- Responsive Canvas renderer and touch-only pedals.
+- Procedural countryside hills, drawn jeep and driver.
+- Simplified vehicle motion, slope response and airborne rotation.
+- Fuel drain and fuel-can pickups.
+- Coin pickups, run distance, best-distance persistence and local coin rewards.
+- Pause and restart.
 
-## Current prototype limits
-This is a playable first milestone, not a pixel-perfect remake. It uses a lightweight custom physics approximation rather than the original game's proprietary physics engine. Audio, garage/upgrades, multiple stages/vehicles, save data and exhaustive device testing are future milestones.
+## Development status
+This is an early playable prototype. It is not yet a full clone or a verified match for the original game's physics. A full suspension/tire-contact solver, improved driver crash animation, garage, vehicle/stage progression, audio and automated browser testing remain future work.
+
+See [PHYSICS.md](PHYSICS.md) for the reference-informed mechanics, current simulation limits and manual QA checklist.
